@@ -1,10 +1,7 @@
 
 <!-- ============================================================ -->
 <!--                    SAMIR | RAINY MIDNIGHT                     -->
-<!--                   GITHUB PROFILE README                      -->
 <!-- ============================================================ -->
-
-<!-- ======================== HERO ============================== -->
 
 <div align="center">
 
@@ -28,13 +25,9 @@
 
 <br/>
 
-<!-- ======================== DIVIDER =========================== -->
-
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=FFFFFF&height=1"/>
 
 <br/>
-
-<!-- ======================== INTRO ============================ -->
 
 <div align="center">
 
@@ -56,8 +49,6 @@ Building knowledge one system at a time.
 
 <br/>
 
-<!-- ======================== QUOTE ============================= -->
-
 <div align="center">
 
 <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark&border=true"/>
@@ -66,13 +57,9 @@ Building knowledge one system at a time.
 
 <br/>
 
-<!-- ======================== DIVIDER =========================== -->
-
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=FFFFFF&height=1"/>
 
 <br/>
-
-<!-- ======================== MINDSET =========================== -->
 
 <div align="center">
 
@@ -110,13 +97,9 @@ Building knowledge one system at a time.
 
 <br/>
 
-<!-- ======================== DIVIDER =========================== -->
-
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=FFFFFF&height=1"/>
 
 <br/>
-
-<!-- ======================== GITHUB STATS ====================== -->
 
 <div align="center">
 
@@ -138,13 +121,9 @@ Building knowledge one system at a time.
 
 <br/>
 
-<!-- ======================== DIVIDER =========================== -->
-
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=FFFFFF&height=1"/>
 
 <br/>
-
-<!-- ======================== CONTRIBUTIONS ==================== -->
 
 <div align="center">
 
@@ -158,8 +137,6 @@ Building knowledge one system at a time.
 
 <br/>
 
-<!-- ======================== SNAKE ============================== -->
-
 <div align="center">
 
 <img src="https://raw.githubusercontent.com/codeewithhmee/codeewithhmee/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution animation"/>
@@ -167,8 +144,6 @@ Building knowledge one system at a time.
 </div>
 
 <br/>
-
-<!-- ======================== TERMINAL ========================== -->
 
 <div align="center">
 
@@ -178,8 +153,6 @@ Building knowledge one system at a time.
 
 <br/>
 
-<!-- ======================== PROFILE VIEWS ===================== -->
-
 <div align="center">
 
 <img src="https://komarev.com/ghpvc/?username=codeewithhmee&style=for-the-badge&color=FFFFFF&labelColor=0D1117&label=VISITORS"/>
@@ -187,8 +160,6 @@ Building knowledge one system at a time.
 </div>
 
 <br/><br/>
-
-<!-- ======================== FINAL MESSAGE ===================== -->
 
 <div align="center">
 
