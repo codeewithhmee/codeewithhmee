@@ -1,196 +1,198 @@
 
-<!--
-╔══════════════════════════════════════════════════════════════════╗
-║                                                                  ║
-║                    SAMIR — PROFILE README                       ║
-║                  CYBERPUNK × MINIMAL PREMIUM                    ║
-║                                                                  ║
-╚══════════════════════════════════════════════════════════════════╝
--->
+<!-- ============================================================ -->
+<!--                    SAMIR | RAINY MIDNIGHT                     -->
+<!--                   GITHUB PROFILE README                      -->
+<!-- ============================================================ -->
 
-<!-- ============================================================ -->
-<!--                         ANIMATED HEADER                       -->
-<!-- ============================================================ -->
+<!-- ======================== HERO ============================== -->
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=250&color=0:020617,30:0F172A,65:075985,100:06B6D4&text=SAMIR&fontSize=90&fontColor=FFFFFF&fontAlignY=38&animation=fadeIn&desc=ENGINEERING%20MINDSET%20%7C%20CONTINUOUS%20EVOLUTION&descAlignY=60&descSize=14"/>
-
-<br/>
-
-<!-- ============================================================ -->
-<!--                       TYPING ANIMATION                       -->
-<!-- ============================================================ -->
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2500&pause=800&color=38BDF8&center=true&vCenter=true&repeat=true&width=700&height=50&lines=THINK+DEEPLY.;DESIGN+INTENTIONALLY.;BUILD+WITH+PURPOSE.;ENGINEER+THE+FUTURE.;NEVER+STOP+EVOLVING." />
+<img width="100%" src="https://i.pinimg.com/originals/b2/6a/ac/b26aac9e27b62fa97df88df0f1d9ab85.gif"/>
 
 <br/><br/>
 
-<img src="https://img.shields.io/badge/STATUS-ALWAYS%20LEARNING-0F172A?style=for-the-badge&labelColor=020617&color=0EA5E9"/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=30&duration=3000&pause=1000&color=FFFFFF&center=true&vCenter=true&repeat=true&width=700&height=65&lines=SAMIR;THINK+DEEPLY.;BUILD+CAREFULLY.;NEVER+STOP+LEARNING."/>
+
+<br/>
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=15&duration=3500&pause=1200&color=CBD5E1&center=true&vCenter=true&width=650&height=35&lines=SOFTWARE+ENGINEERING;PROBLEM+SOLVING;SYSTEM+THINKING;CONTINUOUS+EVOLUTION"/>
 
 <br/><br/>
 
 <a href="https://github.com/codeewithhmee">
-<img src="https://img.shields.io/badge/GITHUB-020617?style=flat-square&logo=github&logoColor=38BDF8"/>
+<img src="https://img.shields.io/badge/GITHUB-FFFFFF?style=for-the-badge&logo=github&logoColor=000000"/>
 </a>
 
 </div>
 
-<!-- ============================================================ -->
-<!--                       ANIMATED DIVIDER                       -->
-<!-- ============================================================ -->
+<br/>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:020617,50:0EA5E9,100:020617&height=2"/>
+<!-- ======================== DIVIDER =========================== -->
 
-<!-- ============================================================ -->
-<!--                       MAIN VISUAL                             -->
-<!-- ============================================================ -->
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=FFFFFF&height=1"/>
 
-<div align="center">
+<br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=400&size=16&duration=4000&pause=1500&color=7DD3FC&center=true&vCenter=true&width=650&height=40&lines=Curiosity+drives+innovation.;Understanding+creates+better+engineering.;Complexity+is+meant+to+be+understood." />
-
-</div>
-
-<!-- ============================================================ -->
-<!--                       ABOUT                                   -->
-<!-- ============================================================ -->
+<!-- ======================== INTRO ============================ -->
 
 <div align="center">
 
-## ◈ THE MINDSET
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=4000&pause=1500&color=FFFFFF&center=true&vCenter=true&width=700&height=40&lines=Curiosity+is+the+beginning+of+engineering.;Understand+the+system%2C+not+just+the+code.;Make+every+line+of+thought+count."/>
 
-</div>
-
-<div align="center">
+<br/><br/>
 
 <sub>COMPUTER ENGINEERING STUDENT · NEPAL</sub>
 
 <br/><br/>
 
-Understanding systems beyond their interfaces.
+**Understanding beyond the surface.**
 
 <br/>
 
-Exploring ideas beyond their implementations.
+Building knowledge one system at a time.
+
+</div>
 
 <br/>
 
-Building knowledge beyond the obvious.
+<!-- ======================== QUOTE ============================= -->
+
+<div align="center">
+
+<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark&border=true"/>
+
+</div>
+
+<br/>
+
+<!-- ======================== DIVIDER =========================== -->
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=FFFFFF&height=1"/>
+
+<br/>
+
+<!-- ======================== MINDSET =========================== -->
+
+<div align="center">
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=3500&pause=1000&color=FFFFFF&center=true&vCenter=true&width=600&height=40&lines=01.+THINK;02.+UNDERSTAND;03.+DESIGN;04.+ENGINEER"/>
 
 <br/><br/>
 
+<table>
+<tr>
+<td align="center" width="33%">
+
+### THINK
+
+<sub>Question assumptions.</sub>
+
+</td>
+<td align="center" width="33%">
+
+### DESIGN
+
+<sub>Think in systems.</sub>
+
+</td>
+<td align="center" width="33%">
+
+### BUILD
+
+<sub>Create with purpose.</sub>
+
+</td>
+</tr>
+</table>
+
 </div>
 
-<!-- ============================================================ -->
-<!--                       ANIMATED QUOTE                          -->
-<!-- ============================================================ -->
+<br/>
+
+<!-- ======================== DIVIDER =========================== -->
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=FFFFFF&height=1"/>
+
+<br/>
+
+<!-- ======================== GITHUB STATS ====================== -->
 
 <div align="center">
 
-<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark&border=true" width="85%"/>
-
-</div>
-
-<!-- ============================================================ -->
-<!--                       VISUAL BREAK                            -->
-<!-- ============================================================ -->
-
-<br/>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:020617,50:0369A1,100:020617&height=1"/>
-
-<br/>
-
-<!-- ============================================================ -->
-<!--                       GITHUB ACTIVITY                         -->
-<!-- ============================================================ -->
-
-<div align="center">
-
-## ◈ DIGITAL FOOTPRINT
-
-<br/>
-
-<img src="https://github-readme-stats.vercel.app/api?username=codeewithhmee&show_icons=true&hide_border=true&bg_color=020617&title_color=38BDF8&icon_color=0EA5E9&text_color=CBD5E1&ring_color=38BDF8" width="49%"/>
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=codeewithhmee&layout=compact&hide_border=true&bg_color=020617&title_color=38BDF8&text_color=CBD5E1" width="49%"/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=3000&pause=1000&color=FFFFFF&center=true&vCenter=true&width=600&height=40&lines=GITHUB+ACTIVITY;THE+DIGITAL+FOOTPRINT"/>
 
 <br/><br/>
 
-<img src="https://streak-stats.demolab.com?user=codeewithhmee&hide_border=true&background=020617&ring=38BDF8&fire=0EA5E9&currStreakLabel=38BDF8&sideLabels=CBD5E1&dates=64748B" width="85%"/>
+<img src="https://github-readme-stats.vercel.app/api?username=codeewithhmee&show_icons=true&hide_border=true&bg_color=0D1117&title_color=FFFFFF&icon_color=CBD5E1&text_color=FFFFFF&ring_color=FFFFFF"/>
+
+<br/><br/>
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=codeewithhmee&layout=compact&hide_border=true&bg_color=0D1117&title_color=FFFFFF&text_color=CBD5E1"/>
+
+<br/><br/>
+
+<img src="https://streak-stats.demolab.com?user=codeewithhmee&hide_border=true&background=0D1117&ring=FFFFFF&fire=CBD5E1&currStreakLabel=FFFFFF&sideLabels=FFFFFF&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=94A3B8"/>
 
 </div>
 
 <br/>
 
-<!-- ============================================================ -->
-<!--                       CONTRIBUTION GRAPH                      -->
-<!-- ============================================================ -->
+<!-- ======================== DIVIDER =========================== -->
 
-<div align="center">
-
-## ◈ CONSISTENCY
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=FFFFFF&height=1"/>
 
 <br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=codeewithhmee&bg_color=020617&color=38BDF8&line=0EA5E9&point=FFFFFF&area=true&area_color=075985&hide_border=true&custom_title=CONTRIBUTION%20ACTIVITY" width="100%"/>
+<!-- ======================== CONTRIBUTIONS ==================== -->
+
+<div align="center">
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=3000&pause=1000&color=FFFFFF&center=true&vCenter=true&width=600&height=40&lines=CONSISTENCY;SMALL+STEPS.+EVERY+DAY."/>
+
+<br/><br/>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=codeewithhmee&bg_color=0D1117&color=FFFFFF&line=CBD5E1&point=FFFFFF&area=true&area_color=475569&hide_border=true&custom_title=CONTRIBUTION%20ACTIVITY" width="100%"/>
 
 </div>
 
 <br/>
 
-<!-- ============================================================ -->
-<!--                       ANIMATED SNAKE                          -->
-<!-- ============================================================ -->
+<!-- ======================== SNAKE ============================== -->
 
 <div align="center">
 
-## ◈ CONTRIBUTION FLOW
-
-<br/>
-
-<img src="https://raw.githubusercontent.com/codeewithhmee/codeewithhmee/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution snake animation"/>
-
-</div>
-
-<!-- ============================================================ -->
-<!--                       ANIMATED VISUALS                        -->
-<!-- ============================================================ -->
-
-<br/>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:020617,50:0EA5E9,100:020617&height=2"/>
-
-<br/>
-
-<div align="center">
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&height=40&lines=01010100+01001001+01001101;THINKING+IN+SYSTEMS;DESIGNING+WITH+INTENTION;EVOLVING+EVERY+DAY"/>
+<img src="https://raw.githubusercontent.com/codeewithhmee/codeewithhmee/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution animation"/>
 
 </div>
 
 <br/>
 
-<!-- ============================================================ -->
-<!--                       PROFILE VIEWS                           -->
-<!-- ============================================================ -->
+<!-- ======================== TERMINAL ========================== -->
 
 <div align="center">
 
-<img src="https://komarev.com/ghpvc/?username=codeewithhmee&style=for-the-badge&color=0369A1&label=PROFILE+VISITORS"/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=2500&pause=1000&color=CBD5E1&center=true&vCenter=true&width=650&height=45&lines=%24+thinking...;%24+learning...;%24+building...;%24+repeat();"/>
+
+</div>
+
+<br/>
+
+<!-- ======================== PROFILE VIEWS ===================== -->
+
+<div align="center">
+
+<img src="https://komarev.com/ghpvc/?username=codeewithhmee&style=for-the-badge&color=FFFFFF&labelColor=0D1117&label=VISITORS"/>
 
 </div>
 
 <br/><br/>
 
-<!-- ============================================================ -->
-<!--                       FINAL MESSAGE                           -->
-<!-- ============================================================ -->
+<!-- ======================== FINAL MESSAGE ===================== -->
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=23&duration=3000&pause=1200&color=38BDF8&center=true&vCenter=true&width=700&height=50&lines=THINK+DEEPLY.;BUILD+CAREFULLY.;STAY+CURIOUS.;NEVER+STOP+LEARNING."/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&duration=3500&pause=1200&color=FFFFFF&center=true&vCenter=true&width=700&height=55&lines=THINK+DEEPLY.;BUILD+CAREFULLY.;STAY+CURIOUS.;KEEP+EVOLVING."/>
 
 <br/><br/>
 
@@ -198,10 +200,12 @@ Building knowledge beyond the obvious.
 
 <br/><br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=160&section=footer&color=0:06B6D4,40:075985,100:020617"/>
+<img width="100%" src="https://i.pinimg.com/originals/b2/6a/ac/b26aac9e27b62fa97df88df0f1d9ab85.gif"/>
+
+<br/><br/>
+
+<sub>© SAMIR · ALWAYS IN PROGRESS</sub>
 
 </div>
 
-<!-- ============================================================ -->
-<!--                       END                                     -->
-<!-- ============================================================ -->
+<!-- ======================== END ================================ -->
